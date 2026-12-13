@@ -292,6 +292,18 @@ footer .wrap{padding-block:64px 40px}
 .menu-open .mast{background:var(--navy-deep);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:rgba(255,255,255,.08)}
 .mast>.wrap{position:relative;z-index:9}
 @media (max-width:960px){.menu-btn{display:block}.mast .nav{display:none}}
+
+/* Profile closing CTA (balanced, matches homepage) */
+.close{position:relative;overflow:hidden;padding-block:112px}
+.close::after{content:"";position:absolute;inset:0 0 0 40%;background:repeating-linear-gradient(118deg,rgba(255,255,255,.06) 0 1px,transparent 1px 16px),linear-gradient(90deg,transparent,rgba(43,90,128,.5));-webkit-mask-image:linear-gradient(90deg,transparent,#000 75%);mask-image:linear-gradient(90deg,transparent,#000 75%);pointer-events:none}
+.close .wrap{position:relative;z-index:1;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}
+.close h2{margin-top:20px}
+.close-side{justify-self:end;width:100%;max-width:400px;padding:28px 30px 30px;background:rgba(8,26,40,.4);border:1px solid rgba(255,255,255,.12);border-top:2px solid var(--coral)}
+.close-side p{margin:0;font-size:17px;line-height:1.6;color:rgba(255,255,255,.88)}
+.close-side .ctas{margin-top:22px}
+.close-side .btn .arr{transition:transform .2s}
+.close-side .btn:hover .arr{transform:translateX(4px)}
+@media (max-width:960px){.close{padding-block:88px}.close .wrap{grid-template-columns:1fr;gap:36px}.close-side{justify-self:start;max-width:none;padding:24px 22px 26px}}
 </style>
 </head>
 <body>
@@ -371,7 +383,7 @@ footer .wrap{padding-block:64px 40px}
         <div class="eyebrow">Work With Scott</div>
         <h2>Start a Conversation.</h2>
       </div>
-      <div>
+      <div class="close-side">
         <p>Speak with Scott about your organization's leadership, operations or readiness.</p>
         <div class="ctas"><a class="btn btn-solid" href="contact.html">Get in Touch <span class="arr" aria-hidden="true">&rarr;</span></a></div>
       </div>
